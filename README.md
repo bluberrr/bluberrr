@@ -1,4 +1,4 @@
-### This is exhilarating
+### This is exhilarating.
 
 <p align="center">
   I am 10 Billion Percent sure science is coolest
